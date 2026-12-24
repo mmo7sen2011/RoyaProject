@@ -1,0 +1,108 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>مراحل التنفيذ</title>
+<meta name="claude:search" content="عرض ثلاثي الأبعاد تفاعلي لمراحل تركيب جمالون معدني. يشغل المستخدم مراحل التنفيذ ويلف المنشأ ويقرب على تفاصيل الوصلات.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{--bg:#f3f5f8;--ink:#14284b;--mut:#5b6678;--acc:#b8862b;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a2e;--ink:#e8edf6;--mut:#9aa8c0;--acc:#e0b453;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a2e;--ink:#e8edf6;--mut:#9aa8c0;--acc:#e0b453;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0}body{background:var(--bg);color:var(--ink);font-family:"Noto Sans Arabic",Tahoma,sans-serif;display:flex;flex-direction:column}
+header{display:flex;gap:10px;align-items:center;padding:8px 12px}header img{width:42px;height:42px;border-radius:6px}h1{font-size:1rem;margin:0}small{color:var(--mut);display:block}
+main{flex:1;position:relative;min-height:0;overflow:hidden}header,nav{position:relative;z-index:1;background:var(--bg)}canvas{display:block;position:absolute;inset:0;width:100%!important;height:100%!important;touch-action:none}
+#info{position:absolute;bottom:8px;inset-inline:8px;background:var(--bg);border-inline-start:4px solid var(--acc);padding:6px 10px;font-size:.8rem;max-width:30rem;pointer-events:none}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:6px 10px;flex:none}
+button{font:inherit;font-size:.8rem;white-space:nowrap;border:1px solid var(--mut);background:none;color:var(--ink);border-radius:4px;padding:6px 10px;cursor:pointer}
+button.on{background:var(--ink);color:var(--bg)}
+</style></head><body>
+<header><img alt="" src="data:image/jpeg;base64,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"><div><h1>مؤسسة الأسد ستيل: مشروع شركة رؤية</h1><small>1,206.54 م²، باكيات 4.09 م. رسم توضيحي وليس تنفيذيًا</small></div></header>
+<main><div id="info"></div></main>
+<nav id="st"></nav><nav id="dt"></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const $=s=>document.querySelector(s),T=THREE,V=(x,y,z)=>new T.Vector3(x,y,z);
+const L=73.63,BAY=L/18,H=3.5,D=x=>15.22+(17.51-15.22)*x/L;
+let north=true; // high side on the north
+const roofY=(x,z)=>H+(north?1-z/D(x):z/D(x));
+const main=document.querySelector('main'),ren=new T.WebGLRenderer({antialias:true,alpha:true});
+ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;main.prepend(ren.domElement);
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.05,600),ctl=new T.OrbitControls(cam,ren.domElement);
+ctl.enableDamping=true;ctl.maxPolarAngle=1.52;
+sc.add(new T.HemisphereLight(0xdfeaff,0x6b5d48,.75));
+const sun=new T.DirectionalLight(0xfff2dc,.85);sun.position.set(20,40,35);sun.castShadow=true;
+Object.assign(sun.shadow.camera,{left:-50,right:50,top:40,bottom:-40});sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0005;sun.shadow.normalBias=.04;sc.add(sun);
+const M=(c,m=.55,r=.45)=>new T.MeshStandardMaterial({color:c,metalness:m,roughness:r,side:T.DoubleSide});
+const steel=M(0x56647a),dark=M(0x353f4f),brace=M(0x8a3b32),tube=M(0x2a62a3),skin=M(0xc9ced4,.6,.35),foam=M(0xe8dcae,0,1),conc=M(0xb8b5ac,0,1),bolt=M(0xd9a520,.8,.3),gut=M(0x3f8f6b),rubber=M(0x17191c,0,1);
+function mesh(g,m,p){const o=new T.Mesh(g,m);o.castShadow=o.receiveShadow=true;p.add(o);return o}
+function box(p,w,h,d,m,x,y,z){const o=mesh(new T.BoxGeometry(w,h,d),m,p);o.position.set(x,y,z);return o}
+function bar(p,a,b,w,m,h=w){const o=mesh(new T.BoxGeometry(w,h,a.distanceTo(b)),m,p);o.position.copy(a).add(b).multiplyScalar(.5);const d=b.clone().sub(a);o.rotation.set(-Math.atan2(d.y,Math.hypot(d.x,d.z)),Math.atan2(d.x,d.z),0,'YXZ');return o}
+function hcol(p,x,z,y0,h,m=steel){box(p,.22,h,.018,m,x,y0+h/2,z-.096);box(p,.22,h,.018,m,x,y0+h/2,z+.096);box(p,.012,h,.18,m,x,y0+h/2,z)}
+const site=new T.Group(),det=new T.Group();sc.add(site,det);site.position.set(-L/2,0,-8);
+let parts=[];
+function item(stage,order){const g=new T.Group();g.userData={stage,order};site.add(g);parts.push(g);return g}
+function build(){
+ site.clear();parts=[];
+ box(site,L+14,.1,34,M(0x9b8b6e,0,1),L/2,-.45,10);box(site,L+14,.05,5,M(0x3c3f45,0,1),L/2,-.38,24);
+ const v=[[0,0],[L,0],[L,D(L)],[0,D(0)],[0,0]].map(a=>V(a[0],-.37,a[1]));
+ site.add(new T.Line(new T.BufferGeometry().setFromPoints(v),new T.LineBasicMaterial({color:0xff2fb0})));
+ // gate from the survey: about 32.7 to 37.5 m from the west corner, outside the boundary
+ for(const x of[32.7,37.5])box(site,.25,2.4,.25,dark,x,.8,D(x)+4.2);
+ for(let i=0;i<19;i++){const x=i*BAY,o=i/19,zs=[0,D(x)];
+  for(const z of zs){box(item(1,o),.7,.4,.7,conc,x,-.2,z);
+   const c=item(2,o);box(c,.42,.03,.42,dark,x,.015,z);hcol(c,x,z,.03,H-.03);
+   for(const a of[-.16,.16])for(const b of[-.16,.16])box(c,.04,.09,.04,bolt,x+a,.07,z+b);}
+  const t=item(4,o),d=D(x),P=(k,up)=>V(x,up?roofY(x,d*k/10):H+.06,d*k/10);
+  for(const z of zs)box(t,.34,.03,.34,dark,x,H,z);
+  bar(t,P(0),P(10),.06,steel,.12);bar(t,P(0,1),P(10,1),.06,steel,.12);
+  for(let k=0;k<=10;k++){bar(t,P(k),P(k,1),.06,steel);if(k<10)bar(t,P(k),P(k+1,1),.05,steel)}
+ }
+ for(let i=0;i<18;i++){const a=i*BAY,b=a+BAY,o=i/18;
+  for(const f of[()=>0,D]){const g=item(3,o);bar(g,V(a,H,f(a)),V(b,H,f(b)),.07,steel);
+   // alternate bays; none across the gate
+   if(i%2==0&&!(f===D&&i==8)){bar(g,V(a,0,f(a)),V(b,H,f(b)),.06,brace);bar(g,V(a,H,f(a)),V(b,0,f(b)),.06,brace)}}
+  const tg=item(5,o),n=13;
+  for(let k=0;k<=n;k++){const za=D(a)*k/n,zb=D(b)*k/n;bar(tg,V(a,roofY(a,za)+.1,za),V(b,roofY(b,zb)+.1,zb),.04,tube,.08)}
+  const pg=item(6,o);
+  const quad=(dy,m)=>{const q=[[a,0],[a,D(a)],[b,D(b)],[b,0]].map(p=>V(p[0],roofY(...p)+dy,p[1]));const g=new T.BufferGeometry().setFromPoints([q[0],q[1],q[2],q[0],q[2],q[3]]);g.computeVertexNormals();mesh(g,m,pg)};
+  quad(.15,foam);quad(.2,skin);
+  for(let x=a+.33;x<b;x+=.33)bar(pg,V(x,roofY(x,0)+.22,0),V(x,roofY(x,D(x))+.22,D(x)),.04,skin,.035);
+  const z=x=>north?D(x)+.14:-.14,e=x=>north?D(x):0;
+  bar(item(7,o),V(a,roofY(a,e(a))+.03,z(a)),V(b,roofY(b,e(b))+.03,z(b)),.22,gut,.13);
+ }
+}
+const stages=[['الأرض','حدود الأرض من الرفع المساحي، والبوابة ناحية الطريق.'],['القواعد','قواعد خرسانية وجوايط. للتوضيح فقط وغير مشمولة بالعرض.'],['الأعمدة','(2) أعمدة HEA 220 (مواصفة 1) أو HEA 180 (مواصفة 2)، و(4) بليتة قاعدة 10 أو 6 مم.'],['الشدادات','(3) زاوية 70×70 مم بالتبادل بين الباكيات، وبدون شداد أمام البوابة.'],['الجمالونات','(1) كمر سيجال 120×3 مم أو 80×3 مم، فوق بليتة رأس العمود.'],['العلب','(7) علب 40×80×2 أو 40×60×2 مم، عمودية على الجمالون. التباعد في الرسم توضيحي.'],['الصاج','(6) ساندوتش بانل 5 سم.'],['مجرى الصرف','(5) صاج مجلفن 1.5 أو 1 مم في الناحية الواطية.']];
+let cur=7,prog=8,last=0,playing=false,mode=-1,dparts=[],playBtn;
+const info=$('#info'),st=$('#st'),dt=$('#dt');
+function btn(p,t,f){const b=document.createElement('button');b.textContent=t;b.onclick=()=>f(b);p.append(b);return b}
+function mark(){[...st.children].forEach((e,i)=>e.classList.toggle('on',mode<0&&!playing&&i==cur+1));[...dt.children].forEach((e,i)=>e.classList.toggle('on',i==mode));if(playBtn){playBtn.textContent=playing?'⏸ إيقاف':'▶ مراحل التنفيذ';playBtn.classList.toggle('on',playing)}}
+function stop(){playing=false;ctl.autoRotate=false}
+function show(n){if(mode>=0)home();stop();cur=n;prog=n+1;info.textContent=stages[n][1];mark()}
+// move the camera back until every corner of the site fits the screen
+function home(){mode=-1;det.clear();site.visible=true;ctl.target.set(0,1.5,0);const dir=V(-.75,.6,.8).normalize();
+ for(let r=30;r<400;r+=3){cam.position.copy(dir).multiplyScalar(r).add(ctl.target);cam.lookAt(ctl.target);cam.updateMatrixWorld();
+  if([0,1,2,3,4,5,6,7].every(i=>{const p=V(i&1?L/2:-L/2,i&2?4.6:0,i&4?10:-8).project(cam);return Math.abs(p.x)<.95&&Math.abs(p.y)<.9}))break}
+ ctl.update();mark()}
+playBtn=btn(st,'▶ مراحل التنفيذ',()=>{if(mode>=0)home();if(playing)stop();else{if(prog>=8)prog=1;playing=true;ctl.autoRotate=!matchMedia('(prefers-reduced-motion:reduce)').matches;ctl.autoRotateSpeed=.5}mark()});
+stages.forEach((s,i)=>btn(st,s[0],()=>show(i)));
+btn(st,'المجمع',()=>{if(mode>=0)home();show(7);home();info.textContent='المنشأ مجمع بكل البنود.'});
+btn(st,'اعكس ميل السقف',()=>{north=!north;build()});
+// joint details, drawn larger than the site; each piece has an exploded offset
+function piece(off){const g=new T.Group();g.userData.off=V(...off);det.add(g);dparts.push(g);return g}
+const bolts=(y,off,s)=>{for(const a of[-s,s])for(const b of[-s,s]){const g=piece(off);mesh(new T.CylinderGeometry(.018,.018,.14,8),bolt,g).position.set(a,y,b);mesh(new T.CylinderGeometry(.034,.034,.03,6),bolt,g).position.set(a,y+.06,b)}};
+const cee=(g,y,len=1.4)=>{box(g,len,.012,.07,steel,0,y+.06,0);box(g,len,.012,.07,steel,0,y-.06,0);box(g,len,.12,.012,steel,0,y,-.029)};
+const details=[
+['قاعدة العمود','من أسفل لأعلى: قاعدة خرسانية بها 4 جوايط، بليتة قاعدة، عمود HEA ملحوم عليها، وردة وصامولة. الجوايط والقواعد خارج العرض.',()=>{box(piece([0,-.35,0]),.8,.3,.8,conc,0,-.17,0);box(piece([0,.15,0]),.46,.035,.46,dark,0,0,0);hcol(piece([0,.6,0]),0,0,.02,.75);bolts(0,[0,1,0],.17)}],
+['رأس العمود','بليتة رأس ملحومة على العمود، وعليها الوتر السفلي للجمالون ومربوط بـ4 مسامير.',()=>{hcol(piece([0,-.3,0]),0,0,-.8,.8);box(piece([0,0,0]),.38,.035,.38,dark,0,.02,0);cee(piece([0,.35,0]),.1);bar(piece([0,.6,0]),V(0,.15,0),V(0,.65,0),.06,steel);bar(piece([0,.6,0]),V(0,.16,0),V(.6,.65,0),.05,steel);bolts(.05,[0,.75,0],.12)}],
+['العلبة على الجمالون','العلبة فوق الوتر العلوي (كمر سيجال) وعمودية عليه، ومثبتة بلحام من الجانبين.',()=>{cee(piece([0,-.1,0]),0);box(piece([0,.3,0]),.08,.08,1,tube,0,.11,0);for(const x of[-.048,.048])box(piece([x*5,.15,0]),.015,.015,.07,bolt,x,.075,0)}],
+['الصاج والمجرى','ساندوتش بانل يثبت على العلبة بمسمار ذاتي الثقب بوردة كاوتش، والمجرى تحت طرف الصاج بحمالة.',()=>{box(piece([0,-.25,0]),.08,.08,1,tube,0,0,0);box(piece([0,.1,0]),1,.012,.9,skin,0,.046,0);box(piece([0,.25,0]),1,.05,.9,foam,0,.078,0);const s=piece([0,.4,0]);box(s,1,.012,.9,skin,0,.11,0);for(let x=-.4;x<.5;x+=.2)box(s,.04,.03,.9,skin,x,.13,0);const b=piece([0,.75,0]);mesh(new T.CylinderGeometry(.007,.003,.17,8),bolt,b).position.set(0,.08,0);mesh(new T.CylinderGeometry(.026,.026,.012,16),rubber,b).position.set(0,.155,0);mesh(new T.CylinderGeometry(.018,.018,.022,6),bolt,b).position.set(0,.172,0);const g=piece([.4,-.2,0]);box(g,.18,.012,.9,gut,.59,-.07,0);box(g,.012,.14,.9,gut,.68,0,0);box(g,.012,.1,.9,gut,.5,-.02,0);box(g,.2,.012,.04,dark,.57,.04,.2)}]];
+function open_(i){mode=i;stop();site.visible=false;det.clear();dparts=[];details[i][2]();info.textContent=details[i][1];const k=Math.max(1,1/cam.aspect);cam.position.set(1.5*k,1.1*k,1.9*k);ctl.target.set(0,.2,0);mark()}
+details.forEach((d,i)=>btn(dt,'🔍 '+d[0],()=>open_(i)));
+function size(){const w=main.clientWidth,h=main.clientHeight;ren.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()}
+build();size();show(7);new ResizeObserver(()=>{size();if(mode<0)home()}).observe(main);size();home();
+(function loop(now=0){requestAnimationFrame(loop);
+ if(playing){prog+=Math.min(.1,(now-last)/1000)/3;const n=Math.min(7,Math.max(0,Math.ceil(prog)-1));if(n!=cur){cur=n;info.textContent=stages[n][1]}if(prog>=8){prog=8;stop();mark()}}
+ last=now;const p=prog;
+ for(const g of parts){const{stage,order}=g.userData,k=Math.min(1,Math.max(0,(p-stage-order*.8)*5));g.visible=k>0;g.position.y=(1-k)*3}
+ for(const g of dparts)g.position.copy(g.userData.off).multiplyScalar(.5);
+ ctl.update();ren.render(sc,cam)})();
+</script></body></html>
